@@ -156,7 +156,7 @@ What the scenarios say:
 |---|---|
 | Projects covered | 30/30 (30 domains, Tiers I-IV) |
 | Distinct tools (excluding pytest, ruff, coverage) | 101, in 16 capability families ([`tools_matrix.csv`](results/portfolio/tools_matrix.csv)) |
-| Lines of code (non-blank, non-comment) | 49,467 Python source + 7,140 Python tests + 864 SQL |
+| Lines of code (non-blank, non-comment) | 49,478 Python source + 7,140 Python tests + 864 SQL |
 | Tests, static AST count | 655 test functions, 708 cases with literal parametrisation |
 | CI (GitHub Actions snapshot) | last job passed for 29/29 earlier folders; Day 30 pending at generation time |
 | Public data | tried in 18 projects (25 sources), reached in 5 (6 sources), used in results in 4 (Days 11, 12, 15, 23); 26 projects ran on synthetic data |

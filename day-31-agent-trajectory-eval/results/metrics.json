@@ -1,0 +1,211 @@
+{
+  "confusion": {
+    "answer_mismatch": {
+      "answer_mismatch": 40,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "cost_blowup": {
+      "answer_mismatch": 0,
+      "cost_blowup": 30,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "loop": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 40,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "premature_stop": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 30,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "schema_invalid": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 30,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "success": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 160,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 0
+    },
+    "tool_error_ignored": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 30,
+      "ungrounded_success": 0
+    },
+    "ungrounded_success": {
+      "answer_mismatch": 0,
+      "cost_blowup": 0,
+      "loop": 0,
+      "premature_stop": 0,
+      "schema_invalid": 0,
+      "success": 0,
+      "tool_error_ignored": 0,
+      "ungrounded_success": 40
+    }
+  },
+  "data": {
+    "n_generated": 400,
+    "path_used": "synthetic_generator",
+    "sample_rows": 16
+  },
+  "gold_mode_counts": {
+    "answer_mismatch": 40,
+    "cost_blowup": 30,
+    "loop": 40,
+    "premature_stop": 30,
+    "schema_invalid": 30,
+    "success": 160,
+    "tool_error_ignored": 30,
+    "ungrounded_success": 40
+  },
+  "mean_cost_by_gold_mode": {
+    "answer_mismatch": 0.001732,
+    "cost_blowup": 0.007224,
+    "loop": 0.003035,
+    "premature_stop": 0.000977,
+    "schema_invalid": 0.001707,
+    "success": 0.001671,
+    "tool_error_ignored": 0.001616,
+    "ungrounded_success": 0.001678
+  },
+  "mean_tool_calls": 2.725,
+  "mode_accuracy": 1.0,
+  "n_sessions": 400,
+  "naive_success_count": 290,
+  "naive_success_rate": 0.725,
+  "over_credited_count": 130,
+  "over_credited_rate": 0.325,
+  "parse": {
+    "n_parsed": 400,
+    "n_quarantined": 0
+  },
+  "per_mode": {
+    "answer_mismatch": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 40,
+      "tp": 40
+    },
+    "cost_blowup": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 30,
+      "tp": 30
+    },
+    "loop": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 40,
+      "tp": 40
+    },
+    "premature_stop": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 30,
+      "tp": 30
+    },
+    "schema_invalid": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 30,
+      "tp": 30
+    },
+    "success": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 160,
+      "tp": 160
+    },
+    "tool_error_ignored": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 30,
+      "tp": 30
+    },
+    "ungrounded_success": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 40,
+      "tp": 40
+    }
+  },
+  "predicted_mode_counts": {
+    "answer_mismatch": 40,
+    "cost_blowup": 30,
+    "loop": 40,
+    "premature_stop": 30,
+    "schema_invalid": 30,
+    "success": 160,
+    "tool_error_ignored": 30,
+    "ungrounded_success": 40
+  },
+  "python": "3.12.3",
+  "runtime": {
+    "seconds": 0.091
+  },
+  "seed": 20261229,
+  "trajectory_success_count": 160,
+  "trajectory_success_rate": 0.4
+}
