@@ -1,0 +1,7 @@
+# Pinned for Python 3.11+ (CI uses 3.11). CPU only. No API key and no paid service.
+pandas==3.0.5
+numpy==2.4.6
+pydantic==2.14.2
+matplotlib==3.11.2
+pytest==9.1.1
+ruff==0.17.0

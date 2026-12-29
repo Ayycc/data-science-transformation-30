@@ -269,7 +269,19 @@ def load_registry(path: Path = REGISTRY) -> dict:
 
 
 def discover(repo: Path) -> list[Path]:
-    return sorted(p for p in repo.iterdir() if p.is_dir() and DAY_RE.match(p.name))
+    """Return the original 30-day portfolio folders.
+
+    Later bonus entries (day-31 and above) are indexed in the root README and are
+    outside this closed retrospective.
+    """
+    found = []
+    for p in repo.iterdir():
+        if not p.is_dir():
+            continue
+        match = DAY_RE.match(p.name)
+        if match and 1 <= int(match.group(1)) <= 30:
+            found.append(p)
+    return sorted(found)
 
 
 def scan_day(folder: Path, reg: dict, ci: dict) -> DayFacts:

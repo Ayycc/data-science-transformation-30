@@ -2,7 +2,7 @@
 
 A public portfolio of 30 end-to-end data science and data transformation projects, one per day, progressing from **advanced** to **distinguished**-level work across 30 industries and the modern data stack.
 
-Each project is built autonomously by a scheduled Claude Code cloud agent from a self-contained prompt in [`prompts/`](./prompts/), following shared [build conventions](./prompts/_conventions.md) and the [agent runbook](./AGENT_RUNBOOK.md). Every number in every project README is produced by the committed code.
+Days 01-30 were built autonomously by a scheduled Claude Code cloud agent from a self-contained prompt in [`prompts/`](./prompts/), following shared [build conventions](./prompts/_conventions.md) and the [agent runbook](./AGENT_RUNBOOK.md). Day 31 was built with Grok Build. Every number in every project README is produced by the committed code.
 
 ## Progression
 
@@ -12,6 +12,7 @@ Each project is built autonomously by a scheduled Claude Code cloud agent from a
 | II | Expert | 8-15 | Scale and specialised methods: distributed compute, orchestration, causal, graph, streaming, geospatial. |
 | III | Principal | 16-23 | Platforms and systems: MLOps, feature stores, Bayesian decision models, data contracts, LLM and RAG pipelines. |
 | IV | Distinguished | 24-30 | Field-defining builds: counterfactual evaluation, privacy, responsible AI, sequential decisions, legacy modernisation, agentic analytics, and a capstone digital twin. |
+| Bonus | Later addition | 31 | Agent-reliability data work built with Grok Build, after the original 30-day Claude Code series. |
 
 ## Progress
 
@@ -48,8 +49,9 @@ Each project is built autonomously by a scheduled Claude Code cloud agent from a
 | 28 | IV Distinguished | [Legacy Reporting Modernisation: SAS/Excel to Iceberg + Ibis](./day-28-legacy-reporting-modernisation-iceberg/) | Financial reporting & insurance | Apache Iceberg (pyiceberg), Ibis, DuckDB | ✅ | [prompt](./prompts/day-28.md) | 0 unexplained diffs over 8 parallel-run closes (131,186 cells traced to 6 documented fixes); DuckDB = Polars 8/8; Iceberg time travel reproduces 8/8 filed returns; +$268,957 incurred restored (synthetic) |
 | 29 | IV Distinguished | [Agentic Analytics: Text-to-SQL over a Semantic Layer with Guardrails](./day-29-agentic-text-to-sql-semantic-layer/) | Enterprise business intelligence | Anthropic SDK (optional), DuckDB, sqlglot | ✅ | [prompt](./prompts/day-29.md) | Offline semantic-layer agent: 47/47 execution accuracy vs 2/47 for a naive raw-schema baseline, 13/13 correct refusals, 13/15 on held-out paraphrases; 40/40 SQL attacks blocked; Claude comparison pending, no API key (SYNTHETIC) |
 | 30 | IV Distinguished | [Capstone: Decision-Intelligence Digital Twin and Portfolio Retrospective](./day-30-capstone-supply-chain-digital-twin/) | Cross-industry (retail supply chain) | SimPy, OR-Tools, PyMC | ✅ | [prompt](./prompts/day-30.md) | Twin calibrated on year 1 reproduces 8/8 hold-out KPIs within 2.9%; optimised plan (DC-East, 25% nearshore, targeted promos) adds +$671k/yr profit (90% +$449k to +$915k) and +$686k CVaR5% (SYNTHETIC); portfolio report covers 30/30 days |
+| 31 | Bonus | [Agent Trajectory Evaluation: Tool-Use Traces, Grounding and Costed Success](./day-31-agent-trajectory-eval/) | AI operations & agent reliability | Pydantic, pandas, matplotlib | ✅ | [prompt](./prompts/day-31.md) | Naive answer-match scoring credits 290/400 SYNTHETIC sessions vs 160/400 trajectory-aware; 130 over-credited; built with Grok Build |
 
-Last build: 2026-11-09
+Last build: 2026-12-29
 <!-- PROGRESS:END -->
 
 ## How each project is structured
